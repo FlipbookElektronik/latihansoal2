@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Latihan Pancasila — Pilihan Ganda + Esai</title>
+<style>
+  :root{--merah:#c62828;--putih:#fff;--hitam:#222;--bg:#faf7f7}
+  body{font-family:system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0;background:linear-gradient(180deg,#fff,#f6f6f6);color:var(--hitam)}
+  header{background:linear-gradient(90deg,var(--merah),#ff5252);color:var(--putih);padding:22px 18px;display:flex;align-items:center;gap:18px}
+  header img{width:84px;height:auto;border-radius:8px;background:var(--putih);padding:6px}
+  header h1{margin:0;font-size:20px}
+  .container{max-width:980px;margin:20px auto;padding:20px}
+  .card{background:var(--putih);border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,.08);overflow:hidden}
+  .inner{padding:24px}
+  h2{color:var(--merah);margin-top:0;text-align:center}
+  .meta{display:flex;gap:12px;align-items:center;margin-bottom:12px}
+  input[type="text"]{flex:1;padding:10px;border-radius:8px;border:1px solid #e6e6e6}
+  .section{margin-top:18px}
+  .q{padding:14px;border-radius:10px;border:1px solid #efefef;margin-bottom:12px;background:#fff}
+  .q p{margin:0 0 8px 0;font-weight:700}
+  label.option{display:block;padding:8px;border-radius:8px;margin-bottom:6px;border:1px solid transparent;cursor:pointer}
+  label.option:hover{background:#fafafa}
+  textarea{width:100%;min-height:110px;padding:12px;border-radius:8px;border:1px solid #ddd;resize:vertical}
+  .actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  button{padding:10px 14px;border-radius:10px;border:0;cursor:pointer;font-weight:700}
+  .btn-primary{background:linear-gradient(90deg,#2e7d32,#66bb6a);color:#fff}
+  .btn-secondary{background:#f1f1f1}
+  .result{margin-top:16px;padding:12px;border-radius:10px;background:#fff7e6;border:1px solid #ffecb3}
+  footer{padding:14px;text-align:center;color:#a42a2a;font-weight:700}
+  .note{font-size:13px;color:#666;margin-top:8px}
+  @media (max-width:720px){header{flex-direction:column;align-items:flex-start} .meta{flex-direction:column}}
+</style>
+</head>
+<body>
+  <header>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Garuda_Pancasila_BW.svg/512px-Garuda_Pancasila_BW.svg.png" alt="Garuda Pancasila">
+    <div>
+      <h1>Latihan Pancasila — Pilihan Ganda & Esai</h1>
+      <div style="font-size:13px;opacity:.95">Tema: Pancasila • by @ramdani2025</div>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <div class="inner">
+        <h2>Latihan Soal Pilihan Ganda & Esai</h2>
+
+        <div class="meta">
+          <input id="studentName" type="text" placeholder="Nama (isi agar hasil tercatat / file diberi nama)" />
+          <div class="note">Jika ingin kirim otomatis ke Google Sheets: isi variabel <code>GOOGLE_FORM_ACTION</code> & <code>ENTRY_*</code> di bagian skrip.</div>
+        </div>
+
+        <!-- ==================== SOAL PILIHAN GANDA ==================== -->
+        <div class="section">
+          <div class="q">
+            <p>1. Sikap tanggung jawab dalam memanfaatkan IPTEK berarti …</p>
+            <label class="option"><input type="radio" name="q1" value="a"> a. Menggunakan teknologi tanpa mempertimbangkan dampaknya</label>
+            <label class="option"><input type="radio" name="q1" value="b"> b. Menyadari konsekuensi penggunaan IPTEK dan memanfaatkannya secara bijak</label>
+            <label class="option"><input type="radio" name="q1" value="c"> c. Menghindari penggunaan teknologi modern sama sekali</label>
+            <label class="option"><input type="radio" name="q1" value="d"> d. Membatasi akses IPTEK hanya untuk kepentingan pribadi</label>
+            <label class="option"><input type="radio" name="q1" value="e"> e. Membiarkan perkembangan IPTEK tanpa pengawasan</label>
+          </div>
+
+          <div class="q">
+            <p>2. Contoh sikap tanggung jawab dalam penggunaan media sosial adalah …</p>
+            <label class="option"><input type="radio" name="q2" value="a"> a. Menyebarkan berita tanpa memeriksa kebenarannya</label>
+            <label class="option"><input type="radio" name="q2" value="b"> b. Memanfaatkan media sosial untuk berbagi karya dan pengetahuan positif</label>
+            <label class="option"><input type="radio" name="q2" value="c"> c. Mengunggah konten yang provokatif untuk menarik perhatian</label>
+            <label class="option"><input type="radio" name="q2" value="d"> d. Menggunakan akun palsu untuk menyerang pihak lain</label>
+            <label class="option"><input type="radio" name="q2" value="e"> e. Mengabaikan etika komunikasi dalam dunia maya</label>
+          </div>
+
+          <div class="q">
+            <p>3. Generasi muda dapat menunjukkan sikap tanggung jawab dalam perkembangan IPTEK dengan cara …</p>
+            <label class="option"><input type="radio" name="q3" value="a"> a. Melakukan plagiarisme karena lebih praktis</label>
+            <label class="option"><input type="radio" name="q3" value="b"> b. Menggunakan teknologi hanya untuk hiburan tanpa produktivitas</label>
+            <label class="option"><input type="radio" name="q3" value="c"> c. Menjaga etika digital dan menghargai hak cipta</label>
+            <label class="option"><input type="radio" name="q3" value="d"> d. Menyebarkan ujaran kebencian sebagai bentuk ekspresi</label>
+            <label class="option"><input type="radio" name="q3" value="e"> e. Menggunakan akun anonim untuk menyerang orang lain</label>
+          </div>
+
+          <div class="q">
+            <p>4. Sikap selektif di bidang politik ditunjukkan dengan …</p>
+            <label class="option"><input type="radio" name="q4" value="a"> a. Menolak semua informasi politik dari media</label>
+            <label class="option"><input type="radio" name="q4" value="b"> b. Menyebarkan isu politik yang belum jelas kebenarannya</label>
+            <label class="option"><input type="radio" name="q4" value="c"> c. Memeriksa kebenaran informasi politik melalui sumber resmi</label>
+            <label class="option"><input type="radio" name="q4" value="d"> d. Tidak peduli terhadap perkembangan politik nasional</label>
+            <label class="option"><input type="radio" name="q4" value="e"> e. Mengutamakan politik identitas dalam kehidupan bermasyarakat</label>
+          </div>
+
+          <div class="q">
+            <p>5. Salah satu bentuk implementasi sikap selektif di bidang politik adalah …</p>
+            <label class="option"><input type="radio" name="q5" value="a"> a. Mengabaikan pemilu karena tidak percaya pada politik</label>
+            <label class="option"><input type="radio" name="q5" value="b"> b. Memverifikasi berita politik di situs resmi pemerintah sebelum menyebarkannya</label>
+            <label class="option"><input type="radio" name="q5" value="c"> c. Mengikuti semua berita politik dari media sosial tanpa kritik</label>
+            <label class="option"><input type="radio" name="q5" value="d"> d. Membagikan konten politik provokatif untuk mendapat dukungan</label>
+            <label class="option"><input type="radio" name="q5" value="e"> e. Menggunakan teknologi untuk menyebarkan ujaran kebencian</label>
+          </div>
+
+          <div class="q">
+            <p>6. Sikap selektif dalam bidang ekonomi berarti …</p>
+            <label class="option"><input type="radio" name="q6" value="a"> a. Membeli produk asing tanpa pertimbangan</label>
+            <label class="option"><input type="radio" name="q6" value="b"> b. Mengutamakan gaya hidup konsumtif</label>
+            <label class="option"><input type="radio" name="q6" value="c"> c. Mendukung produk dalam negeri dan menggunakan teknologi untuk produktivitas</label>
+            <label class="option"><input type="radio" name="q6" value="d"> d. Menolak semua bentuk transaksi digital</label>
+            <label class="option"><input type="radio" name="q6" value="e"> e. Menggunakan aplikasi keuangan yang tidak resmi</label>
+          </div>
+
+          <div class="q">
+            <p>7. Contoh nyata sikap selektif di bidang ekonomi adalah …</p>
+            <label class="option"><input type="radio" name="q7" value="a"> a. Menggunakan aplikasi keuangan ilegal karena lebih cepat</label>
+            <label class="option"><input type="radio" name="q7" value="b"> b. Membeli produk impor meskipun produk lokal tersedia</label>
+            <label class="option"><input type="radio" name="q7" value="c"> c. Mengembangkan usaha berbasis teknologi yang memberdayakan potensi lokal</label>
+            <label class="option"><input type="radio" name="q7" value="d"> d. Menghabiskan waktu untuk belanja online tanpa kendali</label>
+            <label class="option"><input type="radio" name="q7" value="e"> e. Menjadi konsumen pasif dalam ekonomi digital</label>
+          </div>
+
+          <div class="q">
+            <p>8. Kemajuan IPTEK di bidang sosial budaya menuntut sikap selektif agar …</p>
+            <label class="option"><input type="radio" name="q8" value="a"> a. Semua budaya asing ditolak mentah-mentah</label>
+            <label class="option"><input type="radio" name="q8" value="b"> b. Budaya asing dapat diambil sisi positifnya tanpa menghilangkan identitas nasional</label>
+            <label class="option"><input type="radio" name="q8" value="c"> c. Budaya lokal sepenuhnya digantikan budaya global</label>
+            <label class="option"><input type="radio" name="q8" value="d"> d. Masyarakat hanya meniru budaya luar tanpa kritik</label>
+            <label class="option"><input type="radio" name="q8" value="e"> e. Generasi muda melupakan tradisi leluhur</label>
+          </div>
+
+          <div class="q">
+            <p>9. Contoh implementasi sikap selektif di bidang sosial budaya adalah …</p>
+            <label class="option"><input type="radio" name="q9" value="a"> a. Menggunakan media sosial untuk meniru budaya asing secara berlebihan</label>
+            <label class="option"><input type="radio" name="q9" value="b"> b. Memperkenalkan budaya lokal melalui platform digital agar dikenal dunia</label>
+            <label class="option"><input type="radio" name="q9" value="c"> c. Meninggalkan bahasa daerah demi mengikuti tren global</label>
+            <label class="option"><input type="radio" name="q9" value="d"> d. Mengidolakan budaya luar tanpa menghargai budaya sendiri</label>
+            <label class="option"><input type="radio" name="q9" value="e"> e. Mengabaikan warisan budaya nasional karena dianggap kuno</label>
+          </div>
+
+          <div class="q">
+            <p>10. Dari uraian berikut, yang bukan termasuk sikap selektif terhadap pengaruh IPTEK adalah …</p>
+            <label class="option"><input type="radio" name="q10" value="a"> a. Memeriksa kebenaran informasi politik</label>
+            <label class="option"><input type="radio" name="q10" value="b"> b. Mendukung produk lokal dalam ekonomi digital</label>
+            <label class="option"><input type="radio" name="q10" value="c"> c. Melestarikan budaya nasional melalui media teknologi</label>
+            <label class="option"><input type="radio" name="q10" value="d"> d. Menyerap nilai-nilai positif budaya asing</label>
+            <label class="option"><input type="radio" name="q10" value="e"> e. Menolak semua bentuk perkembangan IPTEK</label>
+          </div>
+        </div>
+
+        <!-- ==================== SOAL ESAI ==================== -->
+        <div class="section">
+          <h3>Soal Esai</h3>
+          <div class="q"><p>1. Jelaskan mengapa sikap tanggung jawab penting dalam memanfaatkan perkembangan IPTEK, terutama bagi generasi muda!</p><textarea name="e1"></textarea></div>
+          <div class="q"><p>2. Berikan contoh nyata sikap tanggung jawab dalam penggunaan teknologi informasi dan komunikasi di lingkungan sekolah maupun masyarakat!</p><textarea name="e2"></textarea></div>
+          <div class="q"><p>3. Bagaimana hubungan antara sikap tanggung jawab dan etika digital dalam perkembangan IPTEK?</p><textarea name="e3"></textarea></div>
+          <div class="q"><p>4. Jelaskan bentuk-bentuk sikap selektif terhadap pengaruh kemajuan IPTEK di bidang politik yang dapat menjaga stabilitas NKRI!</p><textarea name="e4"></textarea></div>
+          <div class="q"><p>5. Berikan contoh konkret bagaimana masyarakat dapat bersikap selektif terhadap informasi politik yang beredar di media sosial!</p><textarea name="e5"></textarea></div>
+          <div class="q"><p>6. Apa saja sikap selektif yang perlu ditunjukkan dalam bidang ekonomi agar kemajuan IPTEK memberikan manfaat maksimal bagi kesejahteraan masyarakat?</p><textarea name="e6"></textarea></div>
+          <div class="q"><p>7. Jelaskan contoh implementasi sikap selektif dalam bidang ekonomi melalui dukungan terhadap produk lokal di era ekonomi digital!</p><textarea name="e7"></textarea></div>
+          <div class="q"><p>8. Mengapa sikap selektif dalam bidang sosial budaya sangat penting untuk menjaga identitas nasional di tengah derasnya arus globalisasi?</p><textarea name="e8"></textarea></div>
+          <div class="q"><p>9. Berikan contoh nyata penggunaan IPTEK yang mencerminkan sikap selektif dalam melestarikan budaya Indonesia di kancah global!</p><textarea name="e9"></textarea></div>
+          <div class="q"><p>10. Menurut Anda, bagaimana strategi membangun sikap selektif pada generasi muda agar dapat memanfaatkan IPTEK secara bijak dan bertanggung jawab?</p><textarea name="e10"></textarea></div>
+        </div>
+
+        <div class="actions" style="margin-top:12px">
+          <button class="btn-primary" id="submitBtn">Kirim & Simpan Hasil</button>
+          <button class="btn-secondary" id="downloadBtn" type="button">Download CSV (jika form gagal)</button>
+        </div>
+
+        <div id="resultArea"></div>
+      </div>
+    </div>
+  </div>
+
+  <footer>by @ramdani2025</footer>
+
+<script>
+/* ========== Konfigurasi Google Form ========== */
+const GOOGLE_FORM_ACTION = "https://docs.google.com/forms/d/1dVw-2MlQQExDxnrFVMydA-ef2qIBvOSkDNGcs4KeQy4/formResponse";
+
+const ENTRY_NAME   = "entry.711309727";    // Nama
+const ENTRY_SCORE  = "entry.484652064";    // Nilai
+const ENTRY_STATUS = "entry.1737061837";   // Status
+
+const ENTRY_ESSAY = "";
+const ENTRY_E = { e1: "", e2: "", e3: "", e4: "", e5: "", e6: "", e7: "", e8: "", e9: "", e10: "" };
+
+// ==================== SCRIPT PENILAIAN & SUBMIT ====================
+const correctAnswers = { q1:"b", q2:"b", q3:"c", q4:"c", q5:"b", q6:"c", q7:"c", q8:"b", q9:"b", q10:"e" };
+
+function computeMCQScore(){
+  let correct=0; let total=Object.keys(correctAnswers).length;
+  for(let k in correctAnswers){
+    let sel = document.querySelector(`input[name="${k}"]:checked`);
+    if(sel && sel.value === correctAnswers[k]) correct++;
+  }
+  return {correct,total,percent: Math.round((correct/total)*100)};
+}
+
+function collectEssay(){
+  const essays = {};
+  for(let i=1;i<=10;i++){
+    const val = document.querySelector(`textarea[name="e${i}"]`)?.value.trim() || "";
+    essays["e"+i] = val;
+  }
+  return essays;
+}
+
+document.getElementById("submitBtn").addEventListener("click", async function(){
+  const name = document.getElementById("studentName").value.trim();
+  if(!name){ alert("Isi nama dulu!"); return; }
+
+  const scoreObj = computeMCQScore();
+  const status = scoreObj.percent >= 75 ? "Lulus" : "Belum Lulus";
+  const essays = collectEssay();
+
+  const resultArea = document.getElementById("resultArea");
+  resultArea.innerHTML = `
+    <div class="result">
+      <strong>Hasil:</strong> ${scoreObj.correct} / ${scoreObj.total} benar — Skor ${scoreObj.percent}% <br>
+      Status: <strong>${status}</strong>
+    </div>
+  `;
+
+  if(GOOGLE_FORM_ACTION && ENTRY_NAME){
+    const fd = new FormData();
+    fd.append(ENTRY_NAME, name);
+    if(ENTRY_SCORE) fd.append(ENTRY_SCORE, String(scoreObj.percent));
+    if(ENTRY_STATUS) fd.append(ENTRY_STATUS, status);
+
+    try{
+      await fetch(GOOGLE_FORM_ACTION, { method: "POST", body: fd, mode: "no-cors" });
+      resultArea.innerHTML += `<div class="note" style="color:green;margin-top:8px">Data terkirim ke Google Form.</div>`;
+    }catch(err){
+      console.error(err);
+    }
+  }
+});
+</script>
+</body>
+</html>
